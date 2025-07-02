@@ -11,11 +11,9 @@ Email: joachimdespland@gmail.com
 Wiki: https://github.com/CART315-2023/CourseWiki/wiki/
 
 ### Prerequisites
-
 COMP 232 or COEN 231; COMP 352 or COEN 352; C++ programming knowledge/skills essential
 
 ### Intended Learning Outcomes
-
 By the end of this course, you should be able to:
 * Identify core concepts in computer graphics and explain the graphics pipeline i.e. sequence of steps required to generate a 2D view of a geometrically represented 3D scene
 * Employ the programming principles, data-structures, and algorithms of computer graphics for modeling and rendering 3D scenes
@@ -23,7 +21,6 @@ By the end of this course, you should be able to:
 * Develop OpenGL software systems for real world applications
 
 ### Course Contents
-
 * Introduction to computer graphics and graphics hardware.
 * Introduction to graphics API and graphics systems architecture.
 * Mathematics of 2D and 3D transformations, and 2D and 3D viewing.
@@ -34,23 +31,18 @@ By the end of this course, you should be able to:
 * Introduction to computer animation.
 
 ### Teaching Method
-
 The course comprises of weekly lectures and practical training; both in the form of labs, tutorials, and programming project assignments. **Attendance in lectures and tutorial labs is mandatory for learning and performing well in this course**.
 
 ### Tutorials and Lab sessions
-
 ![image](https://github.com/user-attachments/assets/320c9fa2-c171-4291-ba12-85ab033e8fce)
 
 ### Tutorials
-
 Tutorials are where you will learn to put into practice what you learn in this course. If you skip the tutorials, you will probably not be able to complete the programming projects, and you will probably do badly on the exams.
 
 ### Labs
-
 During the lab time, you will have a TA programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you!
 
 ### Primary Text
-
 There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
 The following are suggested reference textbooks:
 * Computer Graphics Programming in OpenGL with C++, Third Edition by V. Scott Gordon and John
@@ -59,7 +51,6 @@ Clevenger.
 * [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
 
 ### Grading
-
 All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
 
 The midterm will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
@@ -82,11 +73,9 @@ Option B:
 There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
 
 ### Supported Programming Environment
-
 _(discussion in class on the first day)_
 
 ### Course Management
-
 We will use Moodle as our course management system. All the slides, projects and grades will be
 posted on Moodle. You will submit your projects on Moodle. You will reserve a demo time for each
 project on Moodle.
@@ -97,3 +86,6 @@ must indicate:
 * the course number: COMP 371, and
 * a meaningful phrase indicating the purpose of the e-mail
 If your email address is different from the name you use in Moodle, please also mention what your name is in the email.
+
+### Accessibility & Inclusion
+Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, interactions with other students, work or child-care responsibilities, health issues, or any other reason.
