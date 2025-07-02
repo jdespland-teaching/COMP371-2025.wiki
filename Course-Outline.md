@@ -37,14 +37,10 @@ By the end of this course, you should be able to:
 
 The course comprises of weekly lectures and practical training; both in the form of labs and individual programming assignments and a team project. **Attendance in lectures and labs is mandatory for learning and performing well in this course**
 
-### Primary Text
+### Tutorials and Lab sessions
 
-There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
-The following are suggested reference textbooks:
-* Computer Graphics Programming in OpenGL with C++, Third Edition by V. Scott Gordon and John
-Clevenger.
-* [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
-* [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
+![image](https://github.com/user-attachments/assets/320c9fa2-c171-4291-ba12-85ab033e8fce)
+
 
 ### Tutorials
 
@@ -53,6 +49,15 @@ Tutorials are where you will learn to put into practice what you learn in this c
 ### Labs
 
 During the lab time, you will have a programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you :)
+
+### Primary Text
+
+There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
+The following are suggested reference textbooks:
+* Computer Graphics Programming in OpenGL with C++, Third Edition by V. Scott Gordon and John
+Clevenger.
+* [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
+* [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
 
 ### Grading
 
@@ -68,8 +73,8 @@ us by the examination office. The final exam is closed-book, invigilated, and on
 
 Option A:
 * 3 programming group projects (40%)
-* A "closed book" midterm exam (25%)
-* A "closed book" final exam (35%)
+* A closed book midterm exam (25%)
+* A closed book final exam (35%)
 
 Option B:
 * 12 pass/fail tutorials (60%)
@@ -80,3 +85,16 @@ There is no direct mapping between the numerical grade you get in the course and
 ### Supported Programming Environment
 
 _(discussion in class on the first day)_
+
+### Course Management
+
+We will use Moodle as our course management system. All the slides, projects and grades will be
+posted on Moodle. You will submit your projects on Moodle. You will reserve a demo time for each
+project on Moodle.
+
+Please do not use Moodle to message me. I will not be able to reply to you in time. If you want to get in
+touch with me, please send a normal e-mail. When you e-mail me, in the subject of the e-mail you
+must indicate:
+* the course number: COMP 371, and
+* a meaningful phrase indicating the purpose of the e-mail
+If your email address is different from the name you use in Moodle, please also mention what your name is in the email.
