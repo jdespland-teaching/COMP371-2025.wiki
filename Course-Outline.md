@@ -72,6 +72,8 @@ Option B:
 
 There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
 
+Plagiarism or/and lack of regular effort will result in a failing grade. Students should be aware of the University's Code of Conduct (academic), especially all the parts concerning cheating, plagiarism, and the possible consequence of violating this code.
+
 ### Supported Programming Environment
 _(discussion in class on the first day)_
 
