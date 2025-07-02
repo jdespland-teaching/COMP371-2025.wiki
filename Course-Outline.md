@@ -8,7 +8,7 @@ Instructor: Joachim Despland-Lichtert
 
 Email: joachimdespland@gmail.com  
 
-Wiki: https://github.com/CART315-2023/CourseWiki/wiki/
+Wiki: https://github.com/jdespland-teaching/COMP371-2025/wiki/Course-Outline
 
 ### Prerequisites
 COMP 232 or COEN 231; COMP 352 or COEN 352; C++ programming knowledge/skills essential
