@@ -56,7 +56,7 @@ During the lab time, you will have a programmer on duty that will help you if yo
 
 ### Grading
 
-All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. A minimum grade of 20/35 in the projects is required to pass the course. Late submissions are not accepted.
+All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
 
 The midterm will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
 classrooms will be posted on Moodle. The midterm is closed-book, invigilated, and on paper.
