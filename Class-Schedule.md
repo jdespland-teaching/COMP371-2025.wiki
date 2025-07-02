@@ -44,7 +44,5 @@
 * Keyframe animation
 * (Ch.10.6 of E. Angel book)
 
-#### Course Outline
-
 ### Lecture 12:
 * TBD
