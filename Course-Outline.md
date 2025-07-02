@@ -47,7 +47,7 @@ Tutorials are where you will learn to put into practice what you learn in this c
 
 ### Labs
 
-During the lab time, you will have a programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you :)
+During the lab time, you will have a TA programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you :)
 
 ### Primary Text
 
