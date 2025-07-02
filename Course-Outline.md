@@ -76,6 +76,10 @@ Plagiarism or/and lack of regular effort will result in a failing grade. Student
 
 ### Supported Programming Environment
 _(discussion in class on the first day)_
+* gcc or cmake
+* Visual Studio or Visual Studio Code or Jetbrains CLion
+* first tutorial should be about setup & compiling
+* TAs prepare a cmake file ahead of time?
 
 ### Course Management
 We will use Moodle as our course management system. All the slides, projects and grades will be
