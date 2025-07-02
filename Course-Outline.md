@@ -45,7 +45,7 @@ During the lab time, you will have a TA programmer on duty that will help you if
 ### Primary Text
 There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
 The following are suggested reference textbooks:
-* Computer Graphics Programming in OpenGL with C++, Third Edition by V. Scott Gordon and John
+* [Computer Graphics Programming in OpenGL with C++, Third Edition](https://hybrid.concordia.ca/jdesplan/readings/cgbook.pdf) by V. Scott Gordon and John
 Clevenger.
 * [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
 * [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
