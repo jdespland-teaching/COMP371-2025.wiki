@@ -15,6 +15,7 @@ Wiki: https://github.com/CART315-2023/CourseWiki/wiki/
 COMP 232 or COEN 231; COMP 352 or COEN 352; C++ programming knowledge/skills essential
 
 ### Intended Learning Outcomes
+
 By the end of this course, you should be able to:
 * Identify core concepts in computer graphics and explain the graphics pipeline i.e. sequence of steps required to generate a 2D view of a geometrically represented 3D scene
 * Employ the programming principles, data-structures, and algorithms of computer graphics for modeling and rendering 3D scenes
@@ -22,6 +23,7 @@ By the end of this course, you should be able to:
 * Develop OpenGL software systems for real world applications
 
 ### Course Contents
+
 * Introduction to computer graphics and graphics hardware.
 * Introduction to graphics API and graphics systems architecture.
 * Mathematics of 2D and 3D transformations, and 2D and 3D viewing.
@@ -32,12 +34,29 @@ By the end of this course, you should be able to:
 * Introduction to computer animation.
 
 ### Teaching Method
+
 The course comprises of weekly lectures and practical training; both in the form of labs and individual programming assignments and a team project. **Attendance in lectures and labs is mandatory for learning and performing well in this course**
 
 ### Primary Text
+
 There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
 The following are suggested reference textbooks:
+* Computer Graphics Programming in OpenGL with C++, Third Edition by V. Scott Gordon and John
+Clevenger.
 * [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
 * [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
 
+### Grading
 
+All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. A minimum grade of 20/35 in the projects is required to pass the course. Late submissions are not accepted.
+
+_We will be deciding on the full grading and evaluation scheme on the first day of class. Keep in mind that no matter what option is chosen, you will need to do all the tutorials in order to get a good grade in this class._
+
+Option A:
+* 3 programming group projects (40%)
+* A "closed book" midterm exam (25%)
+* A "closed book" final exam (35%)
+
+Option B:
+* 12 pass/fail tutorials (60%)
+* 2 programming group projects (40%)
