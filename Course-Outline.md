@@ -35,12 +35,11 @@ By the end of this course, you should be able to:
 
 ### Teaching Method
 
-The course comprises of weekly lectures and practical training; both in the form of labs and individual programming assignments and a team project. **Attendance in lectures and labs is mandatory for learning and performing well in this course**
+The course comprises of weekly lectures and practical training; both in the form of labs, tutorials, and programming project assignments. **Attendance in lectures and tutorial labs is mandatory for learning and performing well in this course**.
 
 ### Tutorials and Lab sessions
 
 ![image](https://github.com/user-attachments/assets/320c9fa2-c171-4291-ba12-85ab033e8fce)
-
 
 ### Tutorials
 
