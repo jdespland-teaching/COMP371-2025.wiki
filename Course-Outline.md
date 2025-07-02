@@ -1,0 +1,43 @@
+Section CC: Tuesdays and Thursdays 11:45am - 14:30pm
+ 
+Section CD: Mondays and Wednesdays 11:45am - 14:30pm
+
+Classroom: H 937
+
+Instructor: Joachim Despland-Lichtert  
+
+Email: joachimdespland@gmail.com  
+
+Wiki: https://github.com/CART315-2023/CourseWiki/wiki/
+
+### Prerequisites
+
+COMP 232 or COEN 231; COMP 352 or COEN 352; C++ programming knowledge/skills essential
+
+### Intended Learning Outcomes
+By the end of this course, you should be able to:
+* Identify core concepts in computer graphics and explain the graphics pipeline i.e. sequence of steps required to generate a 2D view of a geometrically represented 3D scene
+* Employ the programming principles, data-structures, and algorithms of computer graphics for modeling and rendering 3D scenes
+* Compare, criticize and assess state-of-the-art techniques in computer graphics
+* Develop OpenGL software systems for real world applications
+
+### Course Contents
+* Introduction to computer graphics and graphics hardware.
+* Introduction to graphics API and graphics systems architecture.
+* Mathematics of 2D and 3D transformations, and 2D and 3D viewing.
+* Color models and basic rendering algorithms.
+* Visual realism and visibility.
+* Illumination and shading, global illumination techniques, and textures.
+* Introduction to curves and surfaces, and 3D object modelling.
+* Introduction to computer animation.
+
+### Teaching Method
+The course comprises of weekly lectures and practical training; both in the form of labs and individual programming assignments and a team project. **Attendance in lectures and labs is mandatory for learning and performing well in this course**
+
+### Primary Text
+There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
+The following are suggested reference textbooks:
+* [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
+* [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
+
+
