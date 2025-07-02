@@ -46,11 +46,25 @@ Clevenger.
 * [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
 * [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
 
+### Tutorials
+
+Tutorials are where you will learn to put into practice what you learn in this course. If you skip the tutorials, you will probably not be able to complete the programming projects, and you will probably do badly on the exams.
+
+### Labs
+
+During the lab time, you will have a programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you :)
+
 ### Grading
 
 All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. A minimum grade of 20/35 in the projects is required to pass the course. Late submissions are not accepted.
 
-_We will be deciding on the full grading and evaluation scheme on the first day of class. Keep in mind that no matter what option is chosen, you will need to do all the tutorials in order to get a good grade in this class._
+The midterm will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
+classrooms will be posted on Moodle. The midterm is closed-book, invigilated, and on paper.
+
+The final exam will be held during the finals week. The exact day and time will be communicated to
+us by the examination office. The final exam is closed-book, invigilated, and on paper.
+
+**_We will be deciding on the full grading and evaluation scheme on the first day of class. Keep in mind that no matter what option is chosen, you will need to do all the tutorials in order to get a good grade in this class._**
 
 Option A:
 * 3 programming group projects (40%)
@@ -60,3 +74,9 @@ Option A:
 Option B:
 * 12 pass/fail tutorials (60%)
 * 2 programming group projects (40%)
+
+There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
+
+### Supported Programming Environment
+
+_(discussion in class on the first day)_
