@@ -91,3 +91,6 @@ If your email address is different from the name you use in Moodle, please also 
 
 ### Accessibility & Inclusion
 Please do not hesitate to contact me to bring up any issue related to accessibility, or if you require any accommodations in order to participate - whether that is because of disability, interactions with other students, work or child-care responsibilities, health issues, or any other reason.
+
+### Course Outline
+The tentative course outline can be found here: https://github.com/jdespland-teaching/COMP371-2025/wiki/Class-Schedule
