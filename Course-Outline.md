@@ -53,13 +53,7 @@ Clevenger.
 ### Grading
 All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
 
-The midterm will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
-classrooms will be posted on Moodle. The midterm is closed-book, invigilated, and on paper.
-
-The final exam will be held during the finals week. The exact day and time will be communicated to
-us by the examination office. The final exam is closed-book, invigilated, and on paper.
-
-**_We will be deciding on the full grading and evaluation scheme on the first day of class. Keep in mind that no matter what option is chosen, you will need to do all the tutorials in order to get a good grade in this class._**
+**_We will be deciding on the full grading and evaluation scheme after the first day of class. Keep in mind that no matter what option is chosen, you will need to do all the tutorials in order to get a good grade in this class._**
 
 Option A:
 * 3 programming group projects (40%)
@@ -70,16 +64,21 @@ Option B:
 * 12 pass/fail tutorials (60%)
 * 2 programming group projects (40%)
 
+The midterm will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
+classrooms will be posted on Moodle. The midterm is closed-book, invigilated, and on paper.
+
+The final exam will be held during the finals week. The exact day and time will be communicated to
+us by the examination office. The final exam is closed-book, invigilated, and on paper.
+
 There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
 
 Plagiarism or/and lack of regular effort will result in a failing grade. Students should be aware of the University's Code of Conduct (academic), especially all the parts concerning cheating, plagiarism, and the possible consequence of violating this code.
 
 ### Supported Programming Environment
 _(discussion in class on the first day)_
-* gcc or cmake
-* Visual Studio or Visual Studio Code or Jetbrains CLion
-* first tutorial should be about setup & compiling
-* TAs prepare a cmake file ahead of time?
+* _gcc or cmake_
+* _Visual Studio or Visual Studio Code or Jetbrains CLion_
+* _first tutorial about setup & compiling & c++ basics?_
 
 ### Course Management
 We will use Moodle as our course management system. All the slides, projects and grades will be
