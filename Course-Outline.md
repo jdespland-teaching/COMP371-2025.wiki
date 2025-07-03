@@ -11,7 +11,7 @@ Email: joachimdespland@gmail.com
 Wiki: https://github.com/jdespland-teaching/COMP371-2025/wiki/Course-Outline
 
 ### Prerequisites
-COMP 232 or COEN 231; COMP 352 or COEN 352; C++ programming knowledge/skills essential
+COMP 232 or COEN 231; COMP 352 or COEN 352; C/C++ programming knowledge/skills essential
 
 ### Intended Learning Outcomes
 By the end of this course, you should be able to:
