@@ -61,13 +61,13 @@ Option A:
 * A closed book final exam (35%)
 
 Option B:
-* 12 pass/fail tutorials (60%)
+* pass/fail tutorials twice every week (60%)
 * 2 programming group projects (40%)
 
-The midterm will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
+If there is a midterm, it will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
 classrooms will be posted on Moodle. The midterm is closed-book, invigilated, and on paper.
 
-The final exam will be held during the finals week. The exact day and time will be communicated to
+If there is a final exam, it will be held during the finals week. The exact day and time will be communicated to
 us by the examination office. The final exam is closed-book, invigilated, and on paper.
 
 There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
@@ -75,10 +75,12 @@ There is no direct mapping between the numerical grade you get in the course and
 Plagiarism or/and lack of regular effort will result in a failing grade. Students should be aware of the University's Code of Conduct (academic), especially all the parts concerning cheating, plagiarism, and the possible consequence of violating this code.
 
 ### Supported Programming Environment
-_(discussion in class on the first day)_
-* _gcc or cmake_
-* _Visual Studio or Visual Studio Code or Jetbrains CLion_
-* _first tutorial about setup & compiling & c++ basics?_
+* IDE: Visual Studio Code
+* OS: Windows
+* Compiler: g++ (with WSL on windows)
+* Debugger: gdb
+(Basically the setup described here:  https://code.visualstudio.com/docs/cpp/config-wsl)
+The tutorials will be demonstrated using this environment. If you use a different environment, there is no guarantee that the TAs can answer questions about different tools.
 
 ### Course Management
 We will use Moodle as our course management system. All the slides, projects and grades will be
