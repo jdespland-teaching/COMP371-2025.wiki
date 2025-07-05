@@ -80,7 +80,8 @@ Plagiarism or/and lack of regular effort will result in a failing grade. Student
 * Debugger: gdb
 * OS: Windows
 
-(Basically the setup described here:  https://code.visualstudio.com/docs/cpp/config-wsl)
+The setup is described here:  https://code.visualstudio.com/docs/cpp/config-wsl.
+
 The tutorials will be demonstrated using this environment. If you use a different environment, there is no guarantee that the TAs can answer questions about different tools.
 
 ### Course Management
