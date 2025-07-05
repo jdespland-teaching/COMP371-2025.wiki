@@ -76,9 +76,10 @@ Plagiarism or/and lack of regular effort will result in a failing grade. Student
 
 ### Supported Programming Environment
 * IDE: Visual Studio Code
-* OS: Windows
-* Compiler: g++ (with WSL on windows)
+* Compiler: g++ (with WSL on Windows)
 * Debugger: gdb
+* OS: Windows
+
 (Basically the setup described here:  https://code.visualstudio.com/docs/cpp/config-wsl)
 The tutorials will be demonstrated using this environment. If you use a different environment, there is no guarantee that the TAs can answer questions about different tools.
 
