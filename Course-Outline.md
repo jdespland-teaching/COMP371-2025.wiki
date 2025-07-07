@@ -52,7 +52,7 @@ The following are suggested reference textbooks:
 ### Grading
 **Group projects can be done in a group of either 2 or 3 students**. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
 
-**Twice every week, completion of the tutorials will be given a pass/fail grade**. Students have **until the next tutorial **to demonstrate completion of a tutorial. In order to pass, students must demonstrate to a TA that their code compiles, that it runs correctly, and that it displays the correct basic behavior. Students can demonstrate completion of their tutorials to a TA **during regular lab time**, or **in a Zoom meeting room specified in the Moodle**, during specified times when TAs will be available.
+**Twice every week, completion of the tutorials will be given a pass/fail grade**. Students have **until the next tutorial** to demonstrate completion of a tutorial. In order to pass, students must demonstrate to a TA that their code compiles, that it runs correctly, and that it displays the correct basic behavior. Students can demonstrate completion of their tutorials to a TA **during regular lab time**, or **in a Zoom meeting room specified in the Moodle**, during specified times when TAs will be available.
 
 Grading Scheme:
 * Pass/Fail tutorials twice every week (60%)
