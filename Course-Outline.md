@@ -40,7 +40,7 @@ The course comprises of weekly lectures and practical training; both in the form
 Tutorials are where you will learn to put into practice what you learn in this course. If you skip the tutorials, you will probably not be able to complete the programming projects.
 
 ### Labs
-During the lab time, you will have a TA programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you!
+During the regular lab time, you will have a TA programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. You may use the lab time to demonstrate completion of a tutorial to the TA. Lab TAs are there to help you overcome any programming-related problems. They are not there to do the assignment for you!
 
 ### Primary Text
 There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
@@ -50,9 +50,9 @@ The following are suggested reference textbooks:
 * [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
 
 ### Grading
-Group projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
+**Group projects can be done in a group of either 2 or 3 students**. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
 
-Twice every week, completion of the tutorials will be given a pass/fail grade. Students have until the next tutorial to demonstrate completion of a tutorial. In order to pass, students must demonstrate to a TA that their code compiles, that it runs correctly, and that it displays the correct basic behavior. Students can demonstrate completion of their tutorials to a TA during regular lab time, or in a Zoom meeting room specified in the Moodle, during specified times when TAs will be available.
+**Twice every week, completion of the tutorials will be given a pass/fail grade**. Students have **until the next tutorial **to demonstrate completion of a tutorial. In order to pass, students must demonstrate to a TA that their code compiles, that it runs correctly, and that it displays the correct basic behavior. Students can demonstrate completion of their tutorials to a TA **during regular lab time**, or **in a Zoom meeting room specified in the Moodle**, during specified times when TAs will be available.
 
 Grading Scheme:
 * Pass/Fail tutorials twice every week (60%)
@@ -74,8 +74,7 @@ The tutorials will be demonstrated using this environment. If you use a differen
 
 ### Course Management
 We will use Moodle as our course management system. All the slides, projects and grades will be
-posted on Moodle. You will submit your projects on Moodle. You will reserve a demo time for each
-project on Moodle.
+posted on Moodle. You will reserve a demo time for your project assignments on Moodle.
 
 Please do not use Moodle to message me. I will not be able to reply to you in time. If you want to get in
 touch with me, please send a normal e-mail. When you e-mail me, in the subject of the e-mail you
