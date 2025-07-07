@@ -37,7 +37,7 @@ The course comprises of weekly lectures and practical training; both in the form
 ![image](https://github.com/user-attachments/assets/320c9fa2-c171-4291-ba12-85ab033e8fce)
 
 ### Tutorials
-Tutorials are where you will learn to put into practice what you learn in this course. If you skip the tutorials, you will probably not be able to complete the programming projects, and you will probably do badly on the exams.
+Tutorials are where you will learn to put into practice what you learn in this course. If you skip the tutorials, you will probably not be able to complete the programming projects.
 
 ### Labs
 During the lab time, you will have a TA programmer on duty that will help you if you have any questions about anything you are working on for this course, whether that is the projects, completing the tutorials, or any other programming questions. Lab demonstrators are there to help you overcome any programming-related problems. They are not there to do the assignment for you!
@@ -45,30 +45,18 @@ During the lab time, you will have a TA programmer on duty that will help you if
 ### Primary Text
 There is no prescribed textbook. There is a great variety of references on the subject. Lecture slides for this course will be the primary pointers. There is a vast amount of learning content in the form of notes, programming tutorials, SIGGRAPH courses, etc., available on the Internet.
 The following are suggested reference textbooks:
-* [Computer Graphics Programming in OpenGL with C++, Third Edition](https://hybrid.concordia.ca/jdesplan/readings/cgbook.pdf) by V. Scott Gordon and John
-Clevenger.
+* [Computer Graphics Programming in OpenGL with C++, Third Edition](https://hybrid.concordia.ca/jdesplan/readings/cgbook.pdf) by V. Scott Gordon and John Clevenger.
 * [The OpenGL SuperBible (7th edition)](http://newton.uam.mx/xgeorge/uea/graficacion/Libros_de_apoyo_y_presentaciones/OpenGL_SuperBible/OpenGL_SuperBible_7/OpenGL_SuperBible_7.pdf) Comprehensive Tutorial and Reference by G. Sellers, R. Wright, N. Haemel
 * [Interactive Computer Graphics (6th Edition)](https://csweb.wooster.edu/dbyrnes/cs300/Documents/Interactive%20Computer%20Graphics.pdf) by Edward Angel
 
 ### Grading
-All projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
+Group projects can be done in a group of either 2 or 3 students. A demo will be given to one of our TAs. Missing the demo will result in a 0 grade. All team members must be present during the demo. The TA has the right to ask a student a specific question. The student asked must provide the answer. Failure to provide a satisfactory answer could result in having different grades for the team members. Even though, projects are done in groups, each student is responsible for the whole project and expected to answer any question related to any aspect of the project. Late submissions are not accepted.
 
-**_We will be deciding on the full grading and evaluation scheme after the first day of class. Keep in mind that no matter what option is chosen, you will need to do all the tutorials in order to get a good grade in this class._**
+Twice every week, completion of the tutorials will be given a pass/fail grade. Students have until the next tutorial to demonstrate completion of a tutorial. In order to pass, students must demonstrate to a TA that their code compiles, that it runs correctly, and that it displays the correct basic behavior. Students can demonstrate completion of their tutorials to a TA during regular lab time, or in a Zoom meeting room specified in the Moodle, during specified times when TAs will be available.
 
-Option A:
-* 3 programming group projects (40%)
-* A closed book midterm exam (25%)
-* A closed book final exam (35%)
-
-Option B:
-* pass/fail tutorials twice every week (60%)
+Grading Scheme:
+* Pass/Fail tutorials twice every week (60%)
 * 2 programming group projects (40%)
-
-If there is a midterm, it will tentatively be held on Friday July 25. There is no makeup for the midterm. Exact
-classrooms will be posted on Moodle. The midterm is closed-book, invigilated, and on paper.
-
-If there is a final exam, it will be held during the finals week. The exact day and time will be communicated to
-us by the examination office. The final exam is closed-book, invigilated, and on paper.
 
 There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
 
