@@ -5,44 +5,42 @@
 
 ### Lecture 2:
 * Input and Interaction
-* Geometric Objects and Transformation
-* (Ch.2 and Ch.3 of E. Angel book)
 
 ### Lecture 4:
-* Shadows with Projections
-* Hierarchical Modeling
-* (Ch.5.10 and Ch.10 of E. Angel book)
+* Geometric Objects and Transformation
+* Programmable Shaders
+* (Ch.2, Ch.3, and Ch.9 of E. Angel book)
 
 ### Lecture 5:
-* Curves and Surfaces
-* Rasterization
-* (Ch.12 of E. Angel book)
+* Lighting and Shading
+* (Ch.5 of E. Angel book)
 
 ### Lecture 6:
-* Programmable Shaders
-* (Ch.9 of E. Angel book)
+* Texture Mapping
+* Shadows with Projections
+* (Ch.7.4 and Ch.4.10 of E. Angel book)
 
 ### Lecture 7:
-* Lighting and Shading
-* (Ch.6 and Ch.7.8-7.10 of E. Angel book)
+* Hierarchical Modeling
+* Curves and Surfaces
+* (Ch.8 and Ch.10 of E. Angel book)
 
 ### Lecture 8:
-* Ray Tracing
-* Geometric Queries
-* (Ch.13.2-13.3 of E. Angel book)
+* Keyframe animation
 
 ### Lecture 9:
-* Spatial Data Structures
-* (Ch.10.5,10.10,10.12 of E. Angel book)
+* Ray Tracing
+* Geometric Queries
+* (Ch.11.2-11.3 of E. Angel book)
 
 ### Lecture 10:
-* Texture Mapping
+* Spatial Data Structures
 * Culling and Clipping
-* (Ch.8.7-8.13 and Ch.7.37.7 of E. Angel book)
+* (Ch.8.11 of E. Angel book)
 
 ### Lecture 11:
-* Keyframe animation
-* (Ch.10.6 of E. Angel book)
+* Rasterization
+* (Ch.6.8 of E. Angel book)
 
 ### Lecture 12:
 * TBD
