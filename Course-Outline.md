@@ -57,6 +57,8 @@ The following are suggested reference textbooks:
 Grading Scheme:
 * Pass/Fail tutorials twice every week (60%)
 * 2 programming group projects (40%)
+  * Assignment 1 (20%)
+  * Assignment 2 (20%)
 
 There is no direct mapping between the numerical grade you get in the course and the final letter grade. A higher numerical grade will naturally result in a better letter grade. The cutoff points are determined based on the difficulty of the different assessment tasks of the course.
 
