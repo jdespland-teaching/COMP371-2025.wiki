@@ -20,7 +20,7 @@ You will also need to submit your code on Moodle, accompanied with a readme file
 * The application must feature an interactive camera controlled with mouse and keyboard. The camera must be able to:
   * Rotate to change its viewing direction.
   * Translate around the scene, in a “flying” or “walking” fashion.
-*  The movement controls that result in camera translation must be relative to the camera facing direction. (i.e. pressing “forward” makes the camera go forward relative to the direction it is currently facing).
+  *  The movement controls that result in camera translation must be relative to the camera facing direction. (i.e. pressing “forward” makes the camera go forward relative to the direction it is currently facing).
 * The 3D scene must feature multiple textured surfaces with different textures.
 * The 3D scene must feature at least one of the following:
   * Dynamic lighting with multiple moving light sources. (Meaning the lights move around the scene).
