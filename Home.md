@@ -3,3 +3,5 @@
 ### [[Course Outline]]  
 
 ### [[Class Schedule]]
+
+### [[Project Assignments]]
