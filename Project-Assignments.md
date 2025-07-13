@@ -31,7 +31,7 @@ You will also need to submit your code on Moodle, accompanied with a readme file
 **Due: Final day of class.**
 ### Implementation specifications:
 * All the requirements from Project Assignment 1 still apply.
-  * This time, however, both the dynamic lighting and the hierarchically animated elements are required.
+  * This time, however, both the dynamic lighting and the hierarchically animated elements are required. The dynamic lighting must use the Phong model or better.
   * The camera motion requirements are also now loosened. If desired, the camera may now follow a different method of movement (such as tracking an object in the scene controlled by the user) and may have different controls, as long as there is still some interactive camera motion.
 * The 3D scene must feature complex 3D models loaded from a file. (More complex than simple primitive shapes.)
 * The 3D scene must feature dynamic shadows associated with moving lights.
