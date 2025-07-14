@@ -10,7 +10,7 @@ When presenting the assignment to a TA, the TA may ask you an individual questio
 You will also need to submit your code on Moodle, accompanied with a readme file indicating the keyboard + mouse controls, and the names of your team members.
 
 ## Programming Project Assignment 1
-**Due: First day of week 4. (Week of July 21.)**
+**Due: First day of week 5. (Week of July 28.)**
 ### Implementation specifications:
 * Only the libraries used in the course tutorials may be used. This means:
   * OpenGL
