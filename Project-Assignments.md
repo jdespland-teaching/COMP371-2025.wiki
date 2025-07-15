@@ -17,6 +17,7 @@ You will also need to submit your code on Moodle, accompanied with a readme file
   * GLFW
   * GLM
   * GLEW
+  * stb_image.h
 * The application must feature an interactive camera controlled with mouse and keyboard. The camera must be able to:
   * Rotate to change its viewing direction.
   * Translate around the scene, in a “flying” or “walking” fashion.
