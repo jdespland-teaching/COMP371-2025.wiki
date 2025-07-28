@@ -19,6 +19,7 @@ You will also need to submit your code on Moodle, accompanied with a readme file
   * GLEW (or GLAD)
   * stb_image.h
   * OBJloader from Tut05 (or Assimp)
+  * Any part of the C++ standard library
 * The application must feature an interactive camera controlled with mouse and keyboard. The camera must be able to:
   * Rotate to change its viewing direction.
   * Translate around the scene, in a “flying” or “walking” fashion.
